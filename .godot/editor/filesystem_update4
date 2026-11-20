@@ -6,7 +6,3 @@ res://AutoShooter.cs
 res://Player.cs
 res://Mob.cs
 res://Main.cs
-res://Player.tscn
-res://Coin.tscn
-res://Main.tscn
-res://BulletScene.tscn

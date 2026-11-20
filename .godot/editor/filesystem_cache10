@@ -1,22 +1,22 @@
 78098b89c88a74ebe8c20117b8754620
-::res://::1795015897
+::res://::1795125830
 AutoShooter.cs::CSharpScript::1978463115999323514::1794511536::0::1::::<>Node2D<><>0<>0<><>::
 Bullet.cs::CSharpScript::4625463967034075767::1794969136::0::1::::<>Area2D<><>0<>0<><>::
-BulletScene.tscn::PackedScene::2024487522348358882::1794969518::0::1::::<><><>0<>0<><>::uid://b65uyln1h4fw6::::res://Bullet.cs<>uid://cdj8qtpcs0ylu::::res://art/Pojectiles/Acido_new.png
-Coin.cs::CSharpScript::4850347052419790451::1795008481::0::1::::<>Area2D<><>0<>0<><>::
-Coin.tscn::PackedScene::4651115484710789617::1795010739::0::1::::<><><>0<>0<><>::uid://cbdsripi8talv::::res://Coin.cs<>uid://dgxvlthtwuro4::::res://art/Collectable/Acucar SpriteSheet.png<>uid://rgqj4rr45lj::::res://art/Collectable/Mascavo SpriteSheet.png
+BulletScene.tscn::PackedScene::2024487522348358882::1795021257::0::1::::<><><>0<>0<><>::uid://b65uyln1h4fw6::::res://Bullet.cs<>uid://cdj8qtpcs0ylu::::res://art/Pojectiles/Acido_new.png
+Coin.cs::CSharpScript::4850347052419790451::1795021169::0::1::::<>Area2D<><>0<>0<><>::
+Coin.tscn::PackedScene::4651115484710789617::1795020635::0::1::::<><><>0<>0<><>::uid://cbdsripi8talv::::res://Coin.cs<>uid://dgxvlthtwuro4::::res://art/Collectable/Acucar SpriteSheet.png<>uid://rgqj4rr45lj::::res://art/Collectable/Mascavo SpriteSheet.png
 HUD.cs::CSharpScript::1250651806935651992::1794506785::0::1::::<>CanvasLayer<><>0<>0<><>::
 HUD.tscn::PackedScene::5927780993350414150::1794508550::0::1::::<><><>0<>0<><>::uid://r23b1y7blil1::::res://HUD.cs<>uid://bd31nwkjrynwp::::res://fonts/Xolonium-Regular.ttf
 icon.png::CompressedTexture2D::8500546446846038187::1794508108::1794508108::1::::<><><>0<>0<>6fb95e824f0ec8ae7d5f32fc1592784b<>res://.godot/imported/icon.png-487276ed1e3a0c39cad0279d744ee560.ctex::
 IDamageable.cs::CSharpScript::4068763948415967511::1794501757::0::1::::<><><>0<>0<><>::
 LICENSE.md::TextFile::-1::1790192267::0::1::::<><><>0<>0<><>::
-Main.cs::CSharpScript::5279581850168944416::1794509315::0::1::::<>Node<><>0<>0<><>::
-Main.tscn::PackedScene::639119382213420058::1795007369::0::1::::<><><>0<>0<><>::uid://chhp7avgvb6ci::::res://Main.cs<>uid://km3p7l56sgtx::::res://Mob.tscn<>uid://chv7x63ne2hrq::::res://Player.tscn<>uid://cqppxmb7k5e0u::::res://HUD.tscn<>uid://b7jbgsr5jvwgv::::res://Coin.tscn<>uid://dayl3tigr5ip5::::res://art/Mapa 1600x1600.png<>uid://bfcm743iwwnn0::::res://art/Music/gameover.wav<>uid://oi0loky6oad5::::res://art/Music/Musica gameplay.ogg<>uid://cg68mybp1hbqr::::res://art/Music/Musica Menu.ogg<>uid://c0lckltub1ioh::::res://art/Music/Coin_collect.wav
+Main.cs::CSharpScript::5279581850168944416::1795022014::0::1::::<>Node<><>0<>0<><>::
+Main.tscn::PackedScene::639119382213420058::1795022481::0::1::::<><><>0<>0<><>::uid://chhp7avgvb6ci::::res://Main.cs<>uid://km3p7l56sgtx::::res://Mob.tscn<>uid://chv7x63ne2hrq::::res://Player.tscn<>uid://cqppxmb7k5e0u::::res://HUD.tscn<>uid://b7jbgsr5jvwgv::::res://Coin.tscn<>uid://dayl3tigr5ip5::::res://art/Mapa 1600x1600.png<>uid://bfcm743iwwnn0::::res://art/Music/gameover.wav<>uid://oi0loky6oad5::::res://art/Music/Musica gameplay.ogg<>uid://cg68mybp1hbqr::::res://art/Music/Musica Menu.ogg<>uid://c0lckltub1ioh::::res://art/Music/Coin_collect.wav
 menuInicial.tscn::PackedScene::3227715634705405061::1794873084::0::1::::<><><>0<>0<><>::
 Mob.cs::CSharpScript::2152799254649637698::1794973368::0::1::::<>RigidBody2D<><>0<>0<><>::
 Mob.tscn::PackedScene::728389531280332981::1795008527::0::1::::<><><>0<>0<><>::uid://5w3j3ktix1b7::::res://Mob.cs<>uid://bt1xwd18uxkjk::::res://art/Entity/Aranha_shaders.png<>uid://btl54a3brqsu7::::res://art/Entity/Joaninha_Shade.png
 Player.cs::CSharpScript::5268309592081640964::1794969055::0::1::::<>Area2D<><>0<>0<><>::
-Player.tscn::PackedScene::5309500894791477414::1794973439::0::1::::<><><>0<>0<><>::uid://chcaj3nsql56w::::res://Player.cs<>uid://b3netvmmifepc::::res://art/Entity/ant_animation_new.png<>uid://3gm87huvj8a5::::res://AutoShooter.cs<>uid://33xap36rea0a::::res://BulletScene.tscn
+Player.tscn::PackedScene::5309500894791477414::1795020487::0::1::::<><><>0<>0<><>::uid://chcaj3nsql56w::::res://Player.cs<>uid://b3netvmmifepc::::res://art/Entity/ant_animation_new.png<>uid://3gm87huvj8a5::::res://AutoShooter.cs<>uid://33xap36rea0a::::res://BulletScene.tscn
 README.md::TextFile::-1::1790192267::0::1::::<><><>0<>0<><>::
 SettingsMenu.cs::CSharpScript::8383701829876719703::1794866547::0::1::::<>Control<><>0<>0<><>::
 SettingsMenu.tscn::PackedScene::7904175554330543546::1794866986::0::1::::<><><>0<>0<><>::
