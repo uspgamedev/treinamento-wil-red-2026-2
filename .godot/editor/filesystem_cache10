@@ -1,55 +1,55 @@
 78098b89c88a74ebe8c20117b8754620
-::res://::1795740425
-AutoShooter.cs::CSharpScript::1978463115999323514::1794511536::0::1::::<>Node2D<><>0<>0<><>::
-Bullet.cs::CSharpScript::4625463967034075767::1794969136::0::1::::<>Area2D<><>0<>0<><>::
-BulletScene.tscn::PackedScene::2024487522348358882::1795021257::0::1::::<><><>0<>0<><>::uid://b65uyln1h4fw6::::res://Bullet.cs<>uid://cdj8qtpcs0ylu::::res://art/Pojectiles/Acido_new.png
-Coin.cs::CSharpScript::4850347052419790451::1795021169::0::1::::<>Area2D<><>0<>0<><>::
-Coin.tscn::PackedScene::4651115484710789617::1795611074::0::1::::<><><>0<>0<><>::uid://cbdsripi8talv::::res://Coin.cs<>uid://wej8htg5e25a::::res://art/Collectable/sombra açucar.png<>uid://dgxvlthtwuro4::::res://art/Collectable/Acucar SpriteSheet.png<>uid://rgqj4rr45lj::::res://art/Collectable/Mascavo SpriteSheet.png
-HUD.cs::CSharpScript::1250651806935651992::1795738029::0::1::::<>CanvasLayer<><>0<>0<><>::
-HUD.tscn::PackedScene::5927780993350414150::1795739933::0::1::::<><><>0<>0<><>::uid://r23b1y7blil1::::res://HUD.cs<>uid://3n1ed8l0hltc::::res://art/HUD/Logo.png<>uid://cm184oh5cbplu::::res://SettingsMenu.tscn
-icon.png::CompressedTexture2D::8500546446846038187::1794508108::1794508108::1::::<><><>0<>0<>6fb95e824f0ec8ae7d5f32fc1592784b<>res://.godot/imported/icon.png-487276ed1e3a0c39cad0279d744ee560.ctex::
-IDamageable.cs::CSharpScript::4068763948415967511::1795729466::0::1::::<><><>0<>0<><>::
-LICENSE.md::TextFile::-1::1790192267::0::1::::<><><>0<>0<><>::
-Main.cs::CSharpScript::5279581850168944416::1795740414::0::1::::<>Node<><>0<>0<><>::
-Main.tscn::PackedScene::639119382213420058::1795740425::0::1::::<><><>0<>0<><>::uid://chhp7avgvb6ci::::res://Main.cs<>uid://km3p7l56sgtx::::res://Mob.tscn<>uid://chv7x63ne2hrq::::res://Player.tscn<>uid://cqppxmb7k5e0u::::res://HUD.tscn<>uid://b7jbgsr5jvwgv::::res://Coin.tscn<>uid://dayl3tigr5ip5::::res://art/Mapa 1600x1600.png<>uid://bfcm743iwwnn0::::res://art/Music/gameover.wav<>uid://oi0loky6oad5::::res://art/Music/Musica gameplay.ogg<>uid://cg68mybp1hbqr::::res://art/Music/Musica Menu.ogg<>uid://c0lckltub1ioh::::res://art/Music/Coin_collect.wav
-Mob.cs::CSharpScript::2152799254649637698::1794973368::0::1::::<>RigidBody2D<><>0<>0<><>::
-Mob.tscn::PackedScene::728389531280332981::1795727197::0::1::::<><><>0<>0<><>::uid://5w3j3ktix1b7::::res://Mob.cs<>uid://bt1xwd18uxkjk::::res://art/Entity/Aranha_shaders.png<>uid://btl54a3brqsu7::::res://art/Entity/Joaninha_Shade.png
-Player.cs::CSharpScript::5268309592081640964::1794969055::0::1::::<>Area2D<><>0<>0<><>::
-Player.tscn::PackedScene::5309500894791477414::1795020487::0::1::::<><><>0<>0<><>::uid://chcaj3nsql56w::::res://Player.cs<>uid://b3netvmmifepc::::res://art/Entity/ant_animation_new.png<>uid://3gm87huvj8a5::::res://AutoShooter.cs<>uid://33xap36rea0a::::res://BulletScene.tscn
-README.md::TextFile::-1::1790192267::0::1::::<><><>0<>0<><>::
-resolution_menu.tscn::PackedScene::8910226439278476826::1795737824::0::1::::<><><>0<>0<><>::uid://bxvv7ylbvai28::::res://ResolutionMenu.cs
-ResolutionMenu.cs::CSharpScript::4045449500082914311::1795736800::0::1::::<>Control<><>0<>0<><>::
-SettingsMenu.cs::CSharpScript::3818098901033828627::1795737971::0::1::::<>Control<><>0<>0<><>::
-SettingsMenu.tscn::PackedScene::5670837508939005550::1795737971::0::1::::<><><>0<>0<><>::uid://bunrsb6el672v::::res://SettingsMenu.cs<>uid://cvut8w2k5tnpg::::res://fonts/at01.ttf<>uid://dy7geltlmh0a5::::res://resolution_menu.tscn
-::res://art/::1795007305
-Mapa 1600x1600.png::CompressedTexture2D::7209526016925113212::1795007293::1795007305::1::::<><><>0<>0<>c762bce62b81f8fa672b073d4226a3fb<>res://.godot/imported/Mapa 1600x1600.png-c9500e7d241daa70d165c036fb4ae59e.ctex::
-Mapa.png::CompressedTexture2D::5460200833736002434::1794501757::1794501815::1::::<><><>0<>0<>98ea30e1cd9b57510337db1b764c3feb<>res://.godot/imported/Mapa.png-e2a4e2f2d9de55004dc2301469aecb5c.ctex::
-Red__Larva_1.png::CompressedTexture2D::4189683564784037620::1793733342::1794501815::1::::<><><>0<>0<>c406ec24a6ab2f51b2ff41bdeb6175f8<>res://.godot/imported/Red__Larva_1.png-a19c4ec5dd44c90c53b0bb55ce6033ac.ctex::
-::res://art/Collectable/::1795611022
-Acucar SpriteSheet.png::CompressedTexture2D::7629171511482684253::1794505217::1794505217::1::::<><><>0<>0<>8b3c7da86cc86ffd835f6d3a1a896277<>res://.godot/imported/Acucar SpriteSheet.png-1818df4383dd4e9813a4936b35a720c0.ctex::
-Mascavo SpriteSheet.png::CompressedTexture2D::35487814783867471::1794505221::1794505222::1::::<><><>0<>0<>6112dfb1ee1203cda86ee5f7bc4f4a55<>res://.godot/imported/Mascavo SpriteSheet.png-d631f8b36c3f7728f1e29fcf60e1c819.ctex::
-sombra açucar.png::CompressedTexture2D::1553017852514338280::1795611021::1795611022::1::::<><><>0<>0<>6f0456b965614fa055ca48722e992b4a<>res://.godot/imported/sombra açucar.png-9bb3e985e417b8f2cefcdb1c78cece4b.ctex::
-::res://art/Entity/::1794973195
-ant_animation_new.png::CompressedTexture2D::4378823136500167224::1794970536::1794970537::1::::<><><>0<>0<>66f9523ce7e950e2763ddb716a7ea2d2<>res://.godot/imported/ant_animation_new.png-e19d1437d042016a49f2a5b353c1f05f.ctex::
-aranha_animation.png::CompressedTexture2D::667787843745945243::1794504721::1794504721::1::::<><><>0<>0<>db91685bfee596c131e7ff73d75398cc<>res://.godot/imported/aranha_animation.png-b231bbf820e7bf4543c9d163776be787.ctex::
-Aranha_shaders.png::CompressedTexture2D::3775118511982783740::1794973187::1794973188::1::::<><><>0<>0<>7c576885dd292189a9f0a8525d348151<>res://.godot/imported/Aranha_shaders.png-70268639201d649a6bbd0967060b5d0f.ctex::
-Joaninha_Shade.png::CompressedTexture2D::3744590209239936960::1794973194::1794973195::1::::<><><>0<>0<>db145cc0046275e1db2a8192b2919973<>res://.godot/imported/Joaninha_Shade.png-478eed5fb7597160a0889fe65ab9134c.ctex::
-Joaninha_Sprite.png::CompressedTexture2D::8603062590911625202::1794504310::1794504310::1::::<><><>0<>0<>179003c30ae5a241ab0023f5b13b6bdc<>res://.godot/imported/Joaninha_Sprite.png-d85d466f00cd5bd7781aa68d1d5301fd.ctex::
-::res://art/HUD/::1794506265
-Logo.png::CompressedTexture2D::1993710526737314204::1794506265::1794506265::1::::<><><>0<>0<>679ec469a0b414a3a238fdb283784672<>res://.godot/imported/Logo.png-653409509cd36f98fc62d2ac5a8ffeb3.ctex::
-::res://art/Music/::1795740558
-Coin_collect.wav::AudioStreamWAV::6550410513575463075::1794509342::1794509343::1::::<><><>0<>0<>6b9062993061570464bd34028a543ca2<>res://.godot/imported/Coin_collect.wav-884bcefc59d42a1b70a6fe0473b3ba5f.sample::
-gameover.wav::AudioStreamWAV::2742280973534977559::1790192267::1794509328::1::::<><><>0<>0<>a9d4e77658b04138afb9927386800782<>res://.godot/imported/gameover.wav-899821f23adce65d93dea693eaf101aa.sample::
-Musica gameplay.ogg::AudioStreamOggVorbis::1000697153424420196::1794506237::1794506237::1::::<><><>0<>0<>b26ea65ce589fb4cba7d6b47a87a0a79<>res://.godot/imported/Musica gameplay.ogg-347ab2182fde4d610d8d3a5a074a338a.oggvorbisstr::
-Musica Menu.ogg::AudioStreamOggVorbis::5259996492700162349::1794506233::1794506233::1::::<><><>0<>0<>ee0e2267edc537fa118f986267891a7d<>res://.godot/imported/Musica Menu.ogg-3673f6d63e8c104761a1f40894afc364.oggvorbisstr::
-som_transicao.mp3::AudioStreamMP3::6176467813276597854::1795740558::1795740558::1::::<><><>0<>0<>60acbfc4fb993ed6d20a1a455d707d98<>res://.godot/imported/som_transicao.mp3-603654740bc951a6975dc40046f17d63.mp3str::
-::res://art/Pojectiles/::1795007303
-Acido.png::CompressedTexture2D::1585590591482798718::1794501757::1794504514::1::::<><><>0<>0<>9801ca7ed978c582a8bc6efe1548c744<>res://.godot/imported/Acido.png-43ec78acc5bd443fb343479ef69a8d35.ctex::
-Acido_new.png::CompressedTexture2D::5004020552782263506::1794960420::1794960421::1::::<><><>0<>0<>411588853227b178d3251d3cde1c8cae<>res://.godot/imported/Acido_new.png-b17dcaef9573f58ce10d557f0aa7c13d.ctex::
-::res://fonts/::1795729996
-at01.ttf::FontFile::6289308390646131120::1795729349::1795729996::1::::<><><>0<>0<>0e3322c21e913ff70d98afddb1683785<>res://.godot/imported/at01.ttf-9cc4467f5f8e9e96cfec6678294bb63a.fontdata::
-font bold sh.png::FontFile::6175443928765965522::1795728547::1795729103::1::::<><><>0<>0<>1dab2fb02e266d3bc4b219a8a2f3bcc8<>res://.godot/imported/font bold sh.png-1919b30d8368a135e5c494eb14c1aa38.fontdata::
-FONTLOG.txt::TextFile::-1::1790192267::0::1::::<><><>0<>0<><>::
-LICENSE.txt::TextFile::-1::1790192267::0::1::::<><><>0<>0<><>::
-tinypixel.otf::FontFile::2309528712907967448::1795729224::1795729225::1::::<><><>0<>0<>6b6e28ab278dfeb3b0e60d17b773956b<>res://.godot/imported/tinypixel.otf-61cce8e7c3956c1cf3b60f9621dbfd4d.fontdata::
-Xolonium-Regular.ttf::FontFile::2656392820247906591::1790192267::1790192285::1::::<><><>0<>0<>7fe9534cdef18e5f1fe9143d25469a3e<>res://.godot/imported/Xolonium-Regular.ttf-bc2981e3069cff4c34dd7c8e2bb73fba.fontdata::
+::res://::1795780880
+AutoShooter.cs::CSharpScript::1978463115999323514::1795778136::0::1::::<>Node2D<><>0<>0<><>::
+Bullet.cs::CSharpScript::4625463967034075767::1795778136::0::1::::<>Area2D<><>0<>0<><>::
+BulletScene.tscn::PackedScene::2024487522348358882::1795778136::0::1::::<><><>0<>0<><>::uid://b65uyln1h4fw6::::res://Bullet.cs<>uid://cdj8qtpcs0ylu::::res://art/Pojectiles/Acido_new.png
+Coin.cs::CSharpScript::4850347052419790451::1795778136::0::1::::<>Area2D<><>0<>0<><>::
+Coin.tscn::PackedScene::4651115484710789617::1795778136::0::1::::<><><>0<>0<><>::uid://cbdsripi8talv::::res://Coin.cs<>uid://wej8htg5e25a::::res://art/Collectable/sombra açucar.png<>uid://dgxvlthtwuro4::::res://art/Collectable/Acucar SpriteSheet.png<>uid://rgqj4rr45lj::::res://art/Collectable/Mascavo SpriteSheet.png
+HUD.cs::CSharpScript::1250651806935651992::1795778136::0::1::::<>CanvasLayer<><>0<>0<><>::
+HUD.tscn::PackedScene::5927780993350414150::1795780190::0::1::::<><><>0<>0<><>::uid://r23b1y7blil1::::res://HUD.cs<>uid://3n1ed8l0hltc::::res://art/HUD/Logo.png<>uid://cm184oh5cbplu::::res://SettingsMenu.tscn
+icon.png::CompressedTexture2D::8500546446846038187::1795778136::1795780776::1::::<><><>0<>0<>6fb95e824f0ec8ae7d5f32fc1592784b<>res://.godot/imported/icon.png-487276ed1e3a0c39cad0279d744ee560.ctex::
+IDamageable.cs::CSharpScript::4068763948415967511::1795778136::0::1::::<><><>0<>0<><>::
+LICENSE.md::TextFile::-1::1795778136::0::1::::<><><>0<>0<><>::
+Main.cs::CSharpScript::5279581850168944416::1795778136::0::1::::<>Node<><>0<>0<><>::
+Main.tscn::PackedScene::639119382213420058::1795780190::0::1::::<><><>0<>0<><>::uid://chhp7avgvb6ci::::res://Main.cs<>uid://km3p7l56sgtx::::res://Mob.tscn<>uid://chv7x63ne2hrq::::res://Player.tscn<>uid://cqppxmb7k5e0u::::res://HUD.tscn<>uid://b7jbgsr5jvwgv::::res://Coin.tscn<>uid://dayl3tigr5ip5::::res://art/Mapa 1600x1600.png<>uid://bfcm743iwwnn0::::res://art/Music/gameover.wav<>uid://oi0loky6oad5::::res://art/Music/Musica gameplay.ogg<>uid://cg68mybp1hbqr::::res://art/Music/Musica Menu.ogg<>uid://c0lckltub1ioh::::res://art/Music/Coin_collect.wav<>uid://ct86r1aadobby::::res://art/Music/som_transicao.mp3
+Mob.cs::CSharpScript::2152799254649637698::1795778136::0::1::::<>RigidBody2D<><>0<>0<><>::
+Mob.tscn::PackedScene::728389531280332981::1795778136::0::1::::<><><>0<>0<><>::uid://5w3j3ktix1b7::::res://Mob.cs<>uid://bt1xwd18uxkjk::::res://art/Entity/Aranha_shaders.png<>uid://btl54a3brqsu7::::res://art/Entity/Joaninha_Shade.png
+Player.cs::CSharpScript::5268309592081640964::1795778136::0::1::::<>Area2D<><>0<>0<><>::
+Player.tscn::PackedScene::5309500894791477414::1795778136::0::1::::<><><>0<>0<><>::uid://chcaj3nsql56w::::res://Player.cs<>uid://b3netvmmifepc::::res://art/Entity/ant_animation_new.png<>uid://3gm87huvj8a5::::res://AutoShooter.cs<>uid://33xap36rea0a::::res://BulletScene.tscn
+README.md::TextFile::-1::1795778136::0::1::::<><><>0<>0<><>::
+ResolutionMenu.cs::CSharpScript::4045449500082914311::1795778136::0::1::::<>Control<><>0<>0<><>::
+resolution_menu.tscn::PackedScene::8910226439278476826::1795778136::0::1::::<><><>0<>0<><>::uid://bxvv7ylbvai28::::res://ResolutionMenu.cs
+SettingsMenu.cs::CSharpScript::3818098901033828627::1795778136::0::1::::<>Control<><>0<>0<><>::
+SettingsMenu.tscn::PackedScene::5670837508939005550::1795778136::0::1::::<><><>0<>0<><>::uid://bunrsb6el672v::::res://SettingsMenu.cs<>uid://cvut8w2k5tnpg::::res://fonts/at01.ttf<>uid://dy7geltlmh0a5::::res://resolution_menu.tscn
+::res://art/::1795780777
+Mapa 1600x1600.png::CompressedTexture2D::7209526016925113212::1795778136::1795780777::1::::<><><>0<>0<>c762bce62b81f8fa672b073d4226a3fb<>res://.godot/imported/Mapa 1600x1600.png-c9500e7d241daa70d165c036fb4ae59e.ctex::
+Mapa.png::CompressedTexture2D::5460200833736002434::1795778136::1795780776::1::::<><><>0<>0<>98ea30e1cd9b57510337db1b764c3feb<>res://.godot/imported/Mapa.png-e2a4e2f2d9de55004dc2301469aecb5c.ctex::
+Red__Larva_1.png::CompressedTexture2D::4189683564784037620::1795778136::1795780776::1::::<><><>0<>0<>c406ec24a6ab2f51b2ff41bdeb6175f8<>res://.godot/imported/Red__Larva_1.png-a19c4ec5dd44c90c53b0bb55ce6033ac.ctex::
+::res://art/Collectable/::1795780776
+Acucar SpriteSheet.png::CompressedTexture2D::7629171511482684253::1795778136::1795780776::1::::<><><>0<>0<>8b3c7da86cc86ffd835f6d3a1a896277<>res://.godot/imported/Acucar SpriteSheet.png-1818df4383dd4e9813a4936b35a720c0.ctex::
+Mascavo SpriteSheet.png::CompressedTexture2D::35487814783867471::1795778136::1795780776::1::::<><><>0<>0<>6112dfb1ee1203cda86ee5f7bc4f4a55<>res://.godot/imported/Mascavo SpriteSheet.png-d631f8b36c3f7728f1e29fcf60e1c819.ctex::
+sombra açucar.png::CompressedTexture2D::1553017852514338280::1795778136::1795780776::1::::<><><>0<>0<>6f0456b965614fa055ca48722e992b4a<>res://.godot/imported/sombra açucar.png-9bb3e985e417b8f2cefcdb1c78cece4b.ctex::
+::res://art/Entity/::1795780776
+ant_animation_new.png::CompressedTexture2D::4378823136500167224::1795778136::1795780776::1::::<><><>0<>0<>66f9523ce7e950e2763ddb716a7ea2d2<>res://.godot/imported/ant_animation_new.png-e19d1437d042016a49f2a5b353c1f05f.ctex::
+aranha_animation.png::CompressedTexture2D::667787843745945243::1795778136::1795780776::1::::<><><>0<>0<>db91685bfee596c131e7ff73d75398cc<>res://.godot/imported/aranha_animation.png-b231bbf820e7bf4543c9d163776be787.ctex::
+Aranha_shaders.png::CompressedTexture2D::3775118511982783740::1795778136::1795780776::1::::<><><>0<>0<>7c576885dd292189a9f0a8525d348151<>res://.godot/imported/Aranha_shaders.png-70268639201d649a6bbd0967060b5d0f.ctex::
+Joaninha_Shade.png::CompressedTexture2D::3744590209239936960::1795778136::1795780776::1::::<><><>0<>0<>db145cc0046275e1db2a8192b2919973<>res://.godot/imported/Joaninha_Shade.png-478eed5fb7597160a0889fe65ab9134c.ctex::
+Joaninha_Sprite.png::CompressedTexture2D::8603062590911625202::1795778136::1795780776::1::::<><><>0<>0<>179003c30ae5a241ab0023f5b13b6bdc<>res://.godot/imported/Joaninha_Sprite.png-d85d466f00cd5bd7781aa68d1d5301fd.ctex::
+::res://art/HUD/::1795780776
+Logo.png::CompressedTexture2D::1993710526737314204::1795778136::1795780776::1::::<><><>0<>0<>679ec469a0b414a3a238fdb283784672<>res://.godot/imported/Logo.png-653409509cd36f98fc62d2ac5a8ffeb3.ctex::
+::res://art/Music/::1795780777
+Coin_collect.wav::AudioStreamWAV::6550410513575463075::1795778136::1795780777::1::::<><><>0<>0<>6b9062993061570464bd34028a543ca2<>res://.godot/imported/Coin_collect.wav-884bcefc59d42a1b70a6fe0473b3ba5f.sample::
+gameover.wav::AudioStreamWAV::2742280973534977559::1795778136::1795780777::1::::<><><>0<>0<>a9d4e77658b04138afb9927386800782<>res://.godot/imported/gameover.wav-899821f23adce65d93dea693eaf101aa.sample::
+Musica gameplay.ogg::AudioStreamOggVorbis::1000697153424420196::1795778136::1795780776::1::::<><><>0<>0<>b26ea65ce589fb4cba7d6b47a87a0a79<>res://.godot/imported/Musica gameplay.ogg-347ab2182fde4d610d8d3a5a074a338a.oggvorbisstr::
+Musica Menu.ogg::AudioStreamOggVorbis::5259996492700162349::1795778136::1795780776::1::::<><><>0<>0<>ee0e2267edc537fa118f986267891a7d<>res://.godot/imported/Musica Menu.ogg-3673f6d63e8c104761a1f40894afc364.oggvorbisstr::
+som_transicao.mp3::AudioStreamMP3::6176467813276597854::1795778136::1795780776::1::::<><><>0<>0<>60acbfc4fb993ed6d20a1a455d707d98<>res://.godot/imported/som_transicao.mp3-603654740bc951a6975dc40046f17d63.mp3str::
+::res://art/Pojectiles/::1795780776
+Acido.png::CompressedTexture2D::1585590591482798718::1795778136::1795780776::1::::<><><>0<>0<>9801ca7ed978c582a8bc6efe1548c744<>res://.godot/imported/Acido.png-43ec78acc5bd443fb343479ef69a8d35.ctex::
+Acido_new.png::CompressedTexture2D::5004020552782263506::1795778136::1795780776::1::::<><><>0<>0<>411588853227b178d3251d3cde1c8cae<>res://.godot/imported/Acido_new.png-b17dcaef9573f58ce10d557f0aa7c13d.ctex::
+::res://fonts/::1795780776
+at01.ttf::FontFile::6289308390646131120::1795778136::1795780776::1::::<><><>0<>0<>0e3322c21e913ff70d98afddb1683785<>res://.godot/imported/at01.ttf-9cc4467f5f8e9e96cfec6678294bb63a.fontdata::
+font bold sh.png::FontFile::6175443928765965522::1795778136::1795780776::1::::<><><>0<>0<>1dab2fb02e266d3bc4b219a8a2f3bcc8<>res://.godot/imported/font bold sh.png-1919b30d8368a135e5c494eb14c1aa38.fontdata::
+FONTLOG.txt::TextFile::-1::1795778136::0::1::::<><><>0<>0<><>::
+LICENSE.txt::TextFile::-1::1795778136::0::1::::<><><>0<>0<><>::
+tinypixel.otf::FontFile::2309528712907967448::1795778136::1795780776::1::::<><><>0<>0<>6b6e28ab278dfeb3b0e60d17b773956b<>res://.godot/imported/tinypixel.otf-61cce8e7c3956c1cf3b60f9621dbfd4d.fontdata::
+Xolonium-Regular.ttf::FontFile::2656392820247906591::1795778136::1795780776::1::::<><><>0<>0<>7fe9534cdef18e5f1fe9143d25469a3e<>res://.godot/imported/Xolonium-Regular.ttf-bc2981e3069cff4c34dd7c8e2bb73fba.fontdata::

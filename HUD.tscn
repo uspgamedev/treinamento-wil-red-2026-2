@@ -174,4 +174,5 @@ visible = false
 [connection signal="pressed" from="GameOverlay/DeathMsg/MenuButton" to="." method="OnMenuButtonPressed"]
 [connection signal="pressed" from="Menu/Opcoes/StartButton" to="." method="OnStartButtonPressed"]
 [connection signal="pressed" from="Menu/Opcoes/ConfigButton" to="." method="OnConfigButtonPressed"]
+[connection signal="pressed" from="Menu/Opcoes/ExitButton" to="." method="OnExitButtonPressed"]
 [connection signal="visibility_changed" from="SettingsMenu" to="." method="OnSettingsMenuVisibilityChanged"]

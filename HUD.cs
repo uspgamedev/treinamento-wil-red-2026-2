@@ -75,4 +75,8 @@ public partial class HUD : CanvasLayer
 	public void OnSettingsMenuVisibilityChanged(){
 		_menu.Show();
 	}
+
+	public void OnExitButtonPressed(){
+		GetTree().Quit();
+	}
 }
