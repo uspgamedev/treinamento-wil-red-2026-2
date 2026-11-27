@@ -1,17 +1,23 @@
 using Godot;
 
-public partial class Player : Area2D
+public partial class Player : Area2D, IDamageable
 {
 	[Signal]
 	public delegate void HitEventHandler();
+	
+	[Export] public int MaxHealth { get; set; } = 3;
 
 	[Export]
 	public int Speed { get; set; } = 400;
-
+	
+	private int _health;
+	private CollisionShape2D _collisionShape;
 	public Rect2 PlayArea { get; private set; }
 
 	public override void _Ready()
 	{
+		_collisionShape = GetNode<CollisionShape2D>("CollisionShape2D");
+		SetProcess(false);
 		Hide();
 	}
 
@@ -89,6 +95,7 @@ public partial class Player : Area2D
 
 	public void Start(Vector2 position)
 	{
+		_health = 2;
 		Position = position;
 		GetNode<Camera2D>("Camera2D").ResetSmoothing();
 		Show();
@@ -99,11 +106,47 @@ public partial class Player : Area2D
 
 	public void OnBodyEntered(PhysicsBody2D body)
 	{
-		Hide();
-		EmitSignal(SignalName.Hit);
+		TakeDamage(1);
 		// Must be deferred as we can't change physics properties on a physics callback.
-		GetNode<CollisionShape2D>("CollisionShape2D").SetDeferred(CollisionShape2D.PropertyName.Disabled, true);
-		SetProcess(false);
-		GetNode<AutoShooter>("AutoShooter").Stop();
+		if (_health==0){
+			Hide();
+			EmitSignal(SignalName.Hit);
+		} else {
+			GetNode<Timer>("Imunity").Start();
+			GetNode<Timer>("Piscar").Start();
+			// Desativa Colisão
+			_collisionShape.SetDeferred(CollisionShape2D.PropertyName.Disabled, true);
+		}
+	}
+	
+	public void Heal(int amount)
+	{
+		if (amount > 0 && ((amount + _health) <= MaxHealth)) {
+			_health += amount;
+		}
+	}
+	
+	public void TakeDamage(int amount)
+	{
+		_health -= amount;
+		if (_health <= 0)
+		{
+			GetNode<CollisionShape2D>("CollisionShape2D").SetDeferred(CollisionShape2D.PropertyName.Disabled, true);
+			SetProcess(false);
+			GetNode<AutoShooter>("AutoShooter").Stop();
+		}
+	}
+	
+	public void OnImunityTimeout(){
+		// Reativa colisão:
+		_collisionShape.SetDeferred(CollisionShape2D.PropertyName.Disabled, false);
+		GetNode<AnimatedSprite2D>("AnimatedSprite2D").Visible = true;
+		
+		GetNode<Timer>("Piscar").Stop();
+	}
+	
+	public void OnPiscarTimeout(){
+		bool isVis = GetNode<AnimatedSprite2D>("AnimatedSprite2D").IsVisible();
+		GetNode<AnimatedSprite2D>("AnimatedSprite2D").Visible = !isVis;
 	}
 }

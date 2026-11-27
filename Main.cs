@@ -16,10 +16,13 @@ public partial class Main : Node
 	[Export]
 	public float MinSpawnDistance { get; set; } = 300f;
 
+	[Export] public int MAX_COINS { get; set; } = 100;
+	
+	[Export] public int BASE50 { get; set; } = 50;
 	private int _score;
 	private Rect2 _playArea;
-	private int base50 = 50;
 	private int _highscore;
+	
 
 	public override void _Ready()
 	{
@@ -56,41 +59,42 @@ public partial class Main : Node
 		player.Start(startPosition.Position);
 
 		GetNode<Timer>("StartTimer").Start();
-
+		GetNode<AudioStreamPlayer>("Transicao").Play();
 		var hud = GetNode<HUD>("HUD");
 		hud.UpdateScore(_score);
-		hud.ShowMessage("Get Ready!");
-
-		GetNode<AudioStreamPlayer>("Music").Play();
 	}
 
 	private void OnStartTimerTimeout()
 	{
 		GetNode<Timer>("MobTimer").Start();
 		GetNode<Timer>("CoinTimer").Start();
+
+		GetNode<AudioStreamPlayer>("Music").Play();
 	}
 
 	private void OnCoinSpawnTimerTimeout()
 	{
 		if (CoinScene is null) return;
+		
+		int qtdCoins = GetTree().GetNodesInGroup("coins").Count;
+		if (qtdCoins < MAX_COINS) {
+			Coin coin = CoinScene.Instantiate<Coin>();
+			coin.AddToGroup("coins");
+			
+			coin.Collected += OnCoinCollected;
+			coin.Position = GetRandomPointInPlayArea(40f);
 
-		Coin coin = CoinScene.Instantiate<Coin>();
-		coin.AddToGroup("coins");
-
-		coin.Collected += OnCoinCollected;
-
-		coin.Position = GetRandomPointInPlayArea(40f);
-
-		AddChild(coin);
+			AddChild(coin);
+		}
 	}
 
 	private void OnCoinCollected(int points)
 	{
 		_score+=points;
 		GetNode<HUD>("HUD").UpdateScore(_score);
-		if (_score>=base50) {
+		if (_score>=BASE50) {
 			GetNode<AudioStreamPlayer>("Moedas").Play();
-			base50+=50;
+			BASE50+=50;
 		}
 	}
 

@@ -1,8 +1,11 @@
 [gd_scene format=3 uid="uid://b7jbgsr5jvwgv"]
 
 [ext_resource type="Script" uid="uid://cbdsripi8talv" path="res://Coin.cs" id="1_ou7jl"]
+[ext_resource type="Texture2D" uid="uid://wej8htg5e25a" path="res://art/Collectable/sombra açucar.png" id="2_fj540"]
 [ext_resource type="Texture2D" uid="uid://dgxvlthtwuro4" path="res://art/Collectable/Acucar SpriteSheet.png" id="2_ou7jl"]
 [ext_resource type="Texture2D" uid="uid://rgqj4rr45lj" path="res://art/Collectable/Mascavo SpriteSheet.png" id="3_ufda5"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_r6dml"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_ufda5"]
 atlas = ExtResource("2_ou7jl")
@@ -101,16 +104,18 @@ animations = [{
 "speed": 5.0
 }]
 
-[sub_resource type="CircleShape2D" id="CircleShape2D_r6dml"]
-
 [node name="Coin" type="Area2D" unique_id=108894973]
 script = ExtResource("1_ou7jl")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1801308795]
+scale = Vector2(1.5, 1.5)
+shape = SubResource("CircleShape2D_r6dml")
+
+[node name="Sombra" type="Sprite2D" parent="." unique_id=95778912]
+position = Vector2(0, 11)
+texture = ExtResource("2_fj540")
 
 [node name="Sprite2D" type="AnimatedSprite2D" parent="." unique_id=1625213470]
 texture_filter = 1
 sprite_frames = SubResource("SpriteFrames_n4buf")
 animation = &"mascavo"
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1801308795]
-scale = Vector2(1.5, 1.5)
-shape = SubResource("CircleShape2D_r6dml")

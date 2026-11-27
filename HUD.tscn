@@ -1,7 +1,8 @@
 [gd_scene format=3 uid="uid://cqppxmb7k5e0u"]
 
 [ext_resource type="Script" uid="uid://r23b1y7blil1" path="res://HUD.cs" id="1"]
-[ext_resource type="FontFile" uid="uid://bd31nwkjrynwp" path="res://fonts/Xolonium-Regular.ttf" id="2"]
+[ext_resource type="Texture2D" uid="uid://3n1ed8l0hltc" path="res://art/HUD/Logo.png" id="3_vow1y"]
+[ext_resource type="PackedScene" uid="uid://cm184oh5cbplu" path="res://SettingsMenu.tscn" id="4_ne771"]
 
 [sub_resource type="InputEventAction" id="InputEventAction_vmrao"]
 action = &"start_game"
@@ -12,60 +13,165 @@ events = [SubResource("InputEventAction_vmrao")]
 [node name="HUD" type="CanvasLayer" unique_id=188710813]
 script = ExtResource("1")
 
-[node name="ScoreLabel" type="Label" parent="." unique_id=1299562611]
-anchors_preset = 5
+[node name="GameOverlay" type="VBoxContainer" parent="." unique_id=171506792]
+anchors_preset = 13
 anchor_left = 0.5
 anchor_right = 0.5
-offset_left = -25.0
-offset_right = 25.0
-offset_bottom = 100.0
+anchor_bottom = 1.0
+offset_left = -250.0
+offset_right = 250.0
 grow_horizontal = 2
-theme_override_fonts/font = ExtResource("2")
-theme_override_font_sizes/font_size = 64
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 0
+metadata/_edit_use_anchors_ = true
+
+[node name="HBoxContainer" type="HBoxContainer" parent="GameOverlay" unique_id=1060494291]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+alignment = 1
+
+[node name="Label" type="Label" parent="GameOverlay/HBoxContainer" unique_id=1655552817]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_font_sizes/font_size = 33
+text = "HighScore:"
+
+[node name="HighScore" type="Label" parent="GameOverlay/HBoxContainer" unique_id=2017560367]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 0
+theme_override_font_sizes/font_size = 70
 text = "0"
 horizontal_alignment = 1
 
-[node name="MessageLabel" type="Label" parent="." unique_id=880056057]
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -240.0
-offset_top = -79.5
-offset_right = 240.0
-offset_bottom = 79.5
-grow_horizontal = 2
-grow_vertical = 2
-theme_override_fonts/font = ExtResource("2")
-theme_override_font_sizes/font_size = 64
+[node name="ScoreLabel" type="Label" parent="GameOverlay" unique_id=1299562611]
+layout_mode = 2
+theme_override_font_sizes/font_size = 100
+text = "0"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="DeathMsg" type="VBoxContainer" parent="GameOverlay" unique_id=431740608]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+alignment = 1
+
+[node name="MessageLabel" type="Label" parent="GameOverlay/DeathMsg" unique_id=880056057]
+custom_minimum_size = Vector2(500, 0)
+layout_mode = 2
+theme_override_font_sizes/font_size = 110
 text = "Ant
 Survivors
-
 "
 horizontal_alignment = 1
 autowrap_mode = 2
 
-[node name="StartButton" type="Button" parent="." unique_id=290858306]
+[node name="StartButton" type="Button" parent="GameOverlay/DeathMsg" unique_id=290858306]
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+offset_transform_position = Vector2(0, -10)
+theme_override_font_sizes/font_size = 45
+shortcut = SubResource("Shortcut_b2h4v")
+text = "Jogar Novamente"
+
+[node name="MenuButton" type="Button" parent="GameOverlay/DeathMsg" unique_id=2050027027]
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 45
+shortcut = SubResource("Shortcut_b2h4v")
+text = "Menu Principal
+"
+
+[node name="Menu" type="VBoxContainer" parent="." unique_id=1862376918]
+visible = false
+anchors_preset = 13
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -150.0
+offset_right = 150.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_constants/separation = 68
+alignment = 1
+
+[node name="TextureRect" type="TextureRect" parent="Menu" unique_id=847571210]
+custom_minimum_size = Vector2(200, 0)
+custom_maximum_size = Vector2(500, -1)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+offset_transform_enabled = true
+offset_transform_scale = Vector2(2.5, 2.5)
+texture = ExtResource("3_vow1y")
+expand_mode = 5
+
+[node name="Opcoes" type="VBoxContainer" parent="Menu" unique_id=703699838]
+custom_maximum_size = Vector2(400, -1)
+propagate_maximum_size = false
+layout_mode = 2
+size_flags_vertical = 4
+offset_transform_enabled = true
+theme_override_constants/separation = 13
+alignment = 1
+
+[node name="StartButton" type="Button" parent="Menu/Opcoes" unique_id=378211553]
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 6
+theme_override_font_sizes/font_size = 45
+text = "Iniciar"
+
+[node name="ConfigButton" type="Button" parent="Menu/Opcoes" unique_id=2013636153]
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 6
+theme_override_font_sizes/font_size = 45
+text = "Ajustes"
+
+[node name="ExitButton" type="Button" parent="Menu/Opcoes" unique_id=2006474673]
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 6
+theme_override_font_sizes/font_size = 45
+text = "Sair
+"
+
+[node name="MadeBy" type="HBoxContainer" parent="." unique_id=1617793368]
 anchors_preset = 7
 anchor_left = 0.5
 anchor_top = 1.0
 anchor_right = 0.5
 anchor_bottom = 1.0
-offset_left = -100.0
-offset_top = -140.0
-offset_right = 100.0
-offset_bottom = -40.0
+offset_left = -88.0
+offset_top = -49.0
+offset_right = 88.0
 grow_horizontal = 2
 grow_vertical = 0
-theme_override_fonts/font = ExtResource("2")
-theme_override_font_sizes/font_size = 65
-shortcut = SubResource("Shortcut_b2h4v")
-text = "Start"
 
-[node name="MessageTimer" type="Timer" parent="." unique_id=1781014119]
-wait_time = 2.0
-one_shot = true
+[node name="Nome" type="Label" parent="MadeBy" unique_id=1590538787]
+layout_mode = 2
+size_flags_horizontal = 6
+theme_override_colors/font_color = Color(1, 0, 1, 1)
+theme_override_font_sizes/font_size = 30
+text = "Feito por Josee Lessa & Pedro Groner"
+vertical_alignment = 1
 
-[connection signal="pressed" from="StartButton" to="." method="OnStartButtonPressed"]
-[connection signal="timeout" from="MessageTimer" to="." method="OnMessageTimerTimeout"]
+[node name="SettingsMenu" parent="." unique_id=1181969663 instance=ExtResource("4_ne771")]
+visible = false
+
+[connection signal="pressed" from="GameOverlay/DeathMsg/StartButton" to="." method="OnStartButtonPressed"]
+[connection signal="pressed" from="GameOverlay/DeathMsg/MenuButton" to="." method="OnMenuButtonPressed"]
+[connection signal="pressed" from="Menu/Opcoes/StartButton" to="." method="OnStartButtonPressed"]
+[connection signal="pressed" from="Menu/Opcoes/ConfigButton" to="." method="OnConfigButtonPressed"]
+[connection signal="visibility_changed" from="SettingsMenu" to="." method="OnSettingsMenuVisibilityChanged"]

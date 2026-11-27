@@ -1,8 +1,16 @@
-res://SettingsMenu.cs
+res://SettingsMenu.tscn
+res://HUD.tscn
 res://Coin.cs
+res://SettingsMenu.cs
 res://HUD.cs
 res://Bullet.cs
 res://AutoShooter.cs
 res://Player.cs
 res://Mob.cs
 res://Main.cs
+res://ResolutionMenu.cs
+res://resolution_menu.tscn
+res://Main.tscn
+res://Mob.tscn
+res://Player.tscn
+res://Coin.tscn

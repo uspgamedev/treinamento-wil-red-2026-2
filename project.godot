@@ -32,6 +32,10 @@ window/stretch/mode="canvas_items"
 
 project/assembly_name="Dodge the Creeps with C#"
 
+[gui]
+
+theme/custom_font="uid://cvut8w2k5tnpg"
+
 [input]
 
 move_left={

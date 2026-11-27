@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Dodge the Creeps with C#")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c0aa2050ecf97b0f99ad9e223244fe9cda224517")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+70d8a0016359dfb2cd39ed8b625bb94799371dfe")]
 [assembly: System.Reflection.AssemblyProductAttribute("Dodge the Creeps with C#")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Dodge the Creeps with C#")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

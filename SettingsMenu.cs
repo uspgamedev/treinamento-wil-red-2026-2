@@ -4,37 +4,33 @@ using System;
 public partial class SettingsMenu : Control
 {
 	private HSlider _volumeSlider;
-	private CheckButton _fullscreenToggle;
+	private CheckBox _fullscreenCheck;
 	private Button _backButton;
-	private int _masterBusIndex;
 
 	public override void _Ready()
 	{
-		// Obtém as referências dos nós da cena
 		_volumeSlider = GetNode<HSlider>("VBoxContainer/VolumeSlider");
-		_fullscreenToggle = GetNode<CheckButton>("VBoxContainer/FullscreenCheckButton");
+		_fullscreenCheck = GetNode<CheckBox>("VBoxContainer/FullscreenCheck");
 		_backButton = GetNode<Button>("VBoxContainer/BackButton");
 
-		// Configura o índice do canal de áudio principal
-		_masterBusIndex = AudioServer.GetBusIndex("Master");
+		int busIdx = AudioServer.GetBusIndex("Master");
+		_volumeSlider.Value = Mathf.DbToLinear(AudioServer.GetBusVolumeDb(busIdx));
+		_fullscreenCheck.ButtonPressed = DisplayServer.WindowGetMode() == DisplayServer.WindowMode.Fullscreen;
 
-		// Sincroniza os controles visuais com o estado atual do jogo
-		_fullscreenToggle.ButtonPressed = DisplayServer.WindowGetMode() == DisplayServer.WindowMode.Fullscreen;
-		_volumeSlider.Value = Mathf.DbToLinear(AudioServer.GetBusVolumeDb(_masterBusIndex));
-
-		// Conecta os eventos (Signals) via código usando expressões lambda
+		// Conecta os sinais via código (opcional, caso não conecte pelo editor)
 		_volumeSlider.ValueChanged += OnVolumeSliderValueChanged;
-		_fullscreenToggle.Toggled += OnFullscreenCheckButtonToggled;
+		_fullscreenCheck.Toggled += OnFullscreenCheckToggled;
 		_backButton.Pressed += OnBackButtonPressed;
 	}
 
 	private void OnVolumeSliderValueChanged(double value)
 	{
-		float linearValue = (float)value;
-		AudioServer.SetBusVolumeDb(_masterBusIndex, Mathf.LinearToDb(linearValue));
+		int busIdx = AudioServer.GetBusIndex("Master");
+		float safeValue = Mathf.Max((float)value, 0.0001f);
+		AudioServer.SetBusVolumeDb(busIdx, Mathf.LinearToDb(safeValue));
 	}
 
-	private void OnFullscreenCheckButtonToggled(bool toggledOn)
+	private void OnFullscreenCheckToggled(bool toggledOn)
 	{
 		if (toggledOn)
 		{
@@ -48,6 +44,6 @@ public partial class SettingsMenu : Control
 
 	private void OnBackButtonPressed()
 	{
-		Hide(); // Oculta o menu (ou use GetTree().ChangeSceneToFile(...) se for outra cena)
+		Hide();
 	}
 }

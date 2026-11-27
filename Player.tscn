@@ -70,7 +70,7 @@ animations = [{
 }]
 
 [sub_resource type="CapsuleShape2D" id="2"]
-radius = 50.0
+radius = 42.0
 height = 100.0
 
 [node name="Player" type="Area2D" unique_id=793887122]
@@ -93,4 +93,12 @@ BulletScene = ExtResource("7_dtqjt")
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1473036356]
 position = Vector2(1, 29)
 
+[node name="Imunity" type="Timer" parent="." unique_id=1457416607]
+one_shot = true
+
+[node name="Piscar" type="Timer" parent="." unique_id=1293668708]
+wait_time = 0.1
+
 [connection signal="body_entered" from="." to="." method="OnBodyEntered"]
+[connection signal="timeout" from="Imunity" to="." method="OnImunityTimeout"]
+[connection signal="timeout" from="Piscar" to="." method="OnPiscarTimeout"]
